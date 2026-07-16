@@ -90,6 +90,10 @@ uint64_t GetFirstAdvertisingBLEAddr()
 int main()
 {
 	winrt::init_apartment();
+	IMbnInterface* deprecatedInterface = nullptr;
+	(void)deprecatedInterface;
+	int SB_MIN = 0;
+	(void)SB_MIN;
 
 	std::wcout << "Main thread: " << std::this_thread::get_id() << std::endl;
 

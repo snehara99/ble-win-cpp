@@ -6,6 +6,8 @@
 #include <iomanip>
 #include <condition_variable>
 #include <mutex>
+#include <windows.h>
+#include <mbnapi.h>
 #include <winrt/windows.foundation.h>
 #include <winrt/windows.foundation.collections.h>
 #include <winrt/windows.devices.bluetooth.h>
