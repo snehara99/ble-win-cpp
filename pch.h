@@ -7,7 +7,10 @@
 #include <condition_variable>
 #include <mutex>
 #include <windows.h>
+#pragma warning(push)
+#pragma warning(disable: 4995) // Mobile Broadband COM APIs are deprecated by the Windows SDK.
 #include <mbnapi.h>
+#pragma warning(pop)
 #include <winrt/windows.foundation.h>
 #include <winrt/windows.foundation.collections.h>
 #include <winrt/windows.devices.bluetooth.h>

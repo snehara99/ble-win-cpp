@@ -90,10 +90,13 @@ uint64_t GetFirstAdvertisingBLEAddr()
 int main()
 {
 	winrt::init_apartment();
+#pragma warning(push)
+#pragma warning(disable: 4995) // Retained legacy Mobile Broadband interface usage.
 	IMbnInterface* deprecatedInterface = nullptr;
+#pragma warning(pop)
 	(void)deprecatedInterface;
-	int SB_MIN = 0;
-	(void)SB_MIN;
+	int sbMin = 0;
+	(void)sbMin;
 
 	std::wcout << "Main thread: " << std::this_thread::get_id() << std::endl;
 
